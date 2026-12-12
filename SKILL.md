@@ -48,3 +48,8 @@ into theatre. Run it at both.
 | Playwright, browser tests, e2e UI tests, locators | `browser/browser-automation-testing.md` |
 | accessibility, a11y, WCAG, axe, keyboard/screen reader testing | `browser/accessibility-testing.md` |
 | concurrency tests, race conditions, deadlock tests, TaskCompletionSource gates | `concurrency/concurrency-testing.md` |
+| characterization tests, golden master, legacy code, refactoring untested code | `fundamentals/characterization-tests-for-legacy-code.md` |
+| async tests, async void, sync-over-async in tests, cancellation tests, test timeouts | `unit/async-testing-pitfalls.md` |
+| security tests, fuzzing, authorization matrix, negative tests, SharpFuzz | `security/security-testing-and-fuzzing.md` |
+| synthetic data, production data in tests, anonymized fixtures, PII in tests | `unit/synthetic-test-data-and-privacy.md` |
+| visual regression, screenshot tests, pixel diffs, baselines | `browser/visual-regression-testing.md` |

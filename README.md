@@ -40,8 +40,8 @@ the checks to run before merging.
 
 | Category | Guides |
 | --- | --- |
-| `fundamentals/` | Test strategy and the pyramid, readable Arrange-Act-Assert tests |
-| `unit/` | Mocks/fakes/stubs/spies, determinism (time, random, culture, parallelism), test-data builders |
+| `fundamentals/` | Test strategy and the pyramid, readable Arrange-Act-Assert tests, characterization tests for legacy code |
+| `unit/` | Mocks/fakes/stubs/spies, determinism (time, random, culture, parallelism), test-data builders, async testing pitfalls, synthetic data and test-data privacy |
 | `property/` | Property-based testing with FsCheck, invariants and shrinking |
 | `integration/` | Web API integration tests, Testcontainers, database test doubles |
 | `architecture/` | Architecture tests as executable dependency and convention rules |
@@ -49,7 +49,8 @@ the checks to run before merging.
 | `performance/` | BenchmarkDotNet and load testing discipline |
 | `quality/` | Mutation testing with Stryker, coverage gates that mean something |
 | `ci/` | Flaky-test triage, quarantine, parallel and sharded CI |
-| `browser/` | Playwright browser automation, accessibility testing |
+| `browser/` | Playwright browser automation, visual regression baselines, accessibility testing |
+| `security/` | Authorization-matrix negative tests and fuzzing parsers/codecs |
 | `concurrency/` | Deterministic race/deadlock reproduction with gates and invariants |
 
 ## Stance
