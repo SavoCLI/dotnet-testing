@@ -1,0 +1,28 @@
+{
+  "name": "dotnet-testing",
+  "version": "0.1.0",
+  "description": "Writing tests that actually catch bugs in .NET: test strategy and the pyramid, readable Arrange-Act-Assert tests, mocks/fakes/stubs discipline, determinism for time/random/culture, test-data builders, property-based testing, WebApplicationFactory and Testcontainers integration, architecture and contract tests, load/benchmark testing, mutation and coverage gates, flaky-test CI hygiene, Playwright browser tests, accessibility testing, and concurrency testing.",
+  "tags": [
+    "dotnet",
+    "csharp",
+    "testing",
+    "dotnet-testing",
+    "unit-tests",
+    "integration-tests",
+    "xunit",
+    "mocking",
+    "fakes",
+    "property-based",
+    "fscheck",
+    "testcontainers",
+    "contract-tests",
+    "snapshots",
+    "mutation-testing",
+    "coverage",
+    "flaky-tests",
+    "playwright",
+    "accessibility",
+    "load-testing"
+  ],
+  "entrypoint": "SKILL.md"
+}
